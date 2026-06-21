@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Mindbox.Console/Mindbox.Console.csproj" />
+  <Project Path="Mindbox.Geometry.Tests/Mindbox.Geometry.Tests.csproj" Id="7063dd27-2842-43b5-b005-63901a8f5c7e" />
+  <Project Path="Mindbox.Geometry/Mindbox.Geometry.csproj" Id="3728efed-daea-4708-b977-85b83015d63d" />
+</Solution>
